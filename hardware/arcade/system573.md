@@ -2,7 +2,7 @@
 title: Konami System 573
 description: Konami System Konami
 published: true
-date: '2026-11-26T14:33:58.680Z'
+date: '2026-12-03T00:26:47.407Z'
 tags:
   - arcade
   - hardware
@@ -3269,8 +3269,8 @@ All signals are 5V as they go through level shifters.
 | --: | :------- | :-- | :--------------------------- | --: | :------- | :-- | :--------------------------------- |
 |   1 | `GND`    |     |                              |  23 | `GND`    |     |                                    |
 |   2 | `GND`    |     |                              |  24 | `GND`    |     |                                    |
-|   3 | `/DSR`   | I   | Usually shorted to ground    |  25 | `MCUCLK` | O   | 7.3728 MHz JVS MCU clock           |
-|   4 | `NC`     |     | May actually be `/DTR`?      |  26 | `GND`    |     |                                    |
+|   3 | `/DSR`   | I   | Official security carts short to GND    |  25 | `MCUCLK` | O   | 7.3728 MHz JVS MCU clock           |
+|   4 | `Unknown` |  I  | Pulled-up to 5V     |  26 | `GND`    |     |                                    |
 |   5 | `TX`     | O   |                              |  27 | `DRDY`   | O   | Goes high when 573 updates `D0-D7` |
 |   6 | `RX`     | I   |                              |  28 | `IO0`    | IO  |                                    |
 |   7 | `/RESET` | IO  | System reset (from watchdog) |  29 | `/IREQ`  | I   | Sets `IRDY` when pulsed low        |
